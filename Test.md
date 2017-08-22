@@ -1,0 +1,4 @@
+1. User to User relation: A logged in user can view other logged in users' profile and playlist, but he cannot modify other user's profile or playlist. 
+2. User to domain objects: All types of users are able to search song tracks by typing song's name on the search bar from the main page, including visitor, logged in user and admin. Besides, logged in users and admins could create their own playlists by clicking the create button, and they could add any songs they like into the playlists. 
+3. domain to domain objects: A playlist could contain as many songs as you want by clicking the add button, which can be seen as a one to many relations. 
+4. admin to user relation: an admin can manage a user's profile, deleting for updating their profile by clicking the button. 
