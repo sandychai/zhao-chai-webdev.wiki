@@ -1,0 +1,2 @@
+We are running on Heroku for the POC, and here is the link: https://music-on-the-fly.herokuapp.com/#!/
+Basically we are searching song tracks by tying song's name, which navigates to a detail page, and receive additional information such as artist and album. 
